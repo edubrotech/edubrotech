@@ -23,3 +23,58 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=edubrotech&show_icons=true&locale=en" alt="edubrotech" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=edubrotech&" alt="edubrotech" /></p>
+
+---
+
+# EduBroTech AI Educator Platform
+
+Welcome to the **EduBroTech AI Educator & Portfolio Platform**, architected as specified in [`doc/technical_roadmap_architecture_specification.md`](doc/technical_roadmap_architecture_specification.md).
+
+## Overview
+
+The platform is designed around the **"Obsidian Cyber-Mint"** visual identity:
+- **Primary Background:** `#090D16` (Deep Obsidian Slate)
+- **Elevated Surfaces:** `#111827` (Charcoal Glassmorphism)
+- **Brand Accents:** `#10B981` (Electric Emerald) & `#06B6D4` (Cyber Cyan)
+- **Code & Tags:** `#34D399` (Mint Glow)
+
+## Key Modules & Routes
+
+1. **Dynamic Landing Page (`/`):**
+   - **Hero:** Animated typewriter role switcher (`Staff LLM Architect`, `Top-Rated AI Educator`), dual CTAs, live platform pills.
+   - **Services:** 1:1 Technical Architecture Consultation and Corporate Engineering Training.
+   - **Career Timeline:** Quantified production impact, scale metrics, and tech stack tags.
+   - **Video Theater:** Custom video modal with keyboard `Esc` exit, playlist sidebar, and direct downloadable resource triggers.
+   - **Speaking & Events:** Bento grid with category badges (Keynote, Workshop, Panel, Guest Lecture).
+
+2. **Learning Center (`/learning-center`):**
+   - Filterable catalog of Udemy masterclasses, free YouTube crash courses, and architecture cheat sheets.
+   - Live topic search by keywords (*RAG, Agents, Kafka, vLLM, System Design*).
+
+3. **AI Explorer Sandbox (`/ai-explorer`):**
+   - Interactive LLM System Architecture Visualizer (Guardrails, Redis Semantic Cache, Hybrid Qdrant+Neo4j Retrieval, Cross-Encoder Reranking, vLLM Serving).
+   - Prompt Pattern Simulator (Chain-of-Thought, ReAct multi-agent loops, GraphRAG context injection).
+
+4. **API Endpoints:**
+   - `/api/contact`: Advisory inquiry submission and corporate training request handler.
+   - `/api/youtube`: Cached YouTube Data API fetcher with curated fallback data.
+
+## Quick Start (Local Development)
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Visit [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Running with Docker
+
+Run the production multi-stage standalone container:
+
+```bash
+cd docker
+docker compose up --build -d
+```
+

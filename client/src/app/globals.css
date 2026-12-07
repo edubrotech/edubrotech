@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0F1722;
+  --foreground: #FFFDF7;
+  --surface: #131E2B;
+  --card: rgba(19, 30, 43, 0.85);
+  --border: #263B54;
+  --accent-terracotta: #D34A32;
+  --accent-cream: #F6EEDA;
+  --accent-amber: #E5835C;
+  --text-muted: #94A7BD;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(211, 74, 50, 0.4);
+  color: #FFFDF7;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(19, 30, 43, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(38, 59, 84, 0.85);
+}
+
+.glass-panel-interactive {
+  background: rgba(19, 30, 43, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(38, 59, 84, 0.8);
+  transition: all 0.25s ease-in-out;
+}
+
+.glass-panel-interactive:hover {
+  background: rgba(24, 38, 55, 0.9);
+  border-color: rgba(211, 74, 50, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(211, 74, 50, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Brand Glow Gradients */
+.text-gradient-brand,
+.text-gradient-terracotta {
+  background: linear-gradient(135deg, #D34A32 0%, #E5835C 45%, #F6EEDA 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-cream {
+  background: linear-gradient(135deg, #FFFDF7 0%, #F6EEDA 55%, #E5835C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Aliased gradients for existing components */
+.text-gradient-emerald {
+  background: linear-gradient(135deg, #D34A32 0%, #E5835C 50%, #F6EEDA 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-cyan {
+  background: linear-gradient(135deg, #F6EEDA 0%, #FFFDF7 40%, #E5835C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cyber-grid-bg,
+.brand-grid-bg {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(38, 59, 84, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 59, 84, 0.2) 1px, transparent 1px);
+}
+
+.cyber-radial-glow,
+.brand-radial-glow {
+  background: radial-gradient(circle at 50% 0%, rgba(211, 74, 50, 0.16) 0%, rgba(246, 238, 218, 0.04) 35%, transparent 70%);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A1017;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #263B54;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #365173;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

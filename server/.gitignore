@@ -1,0 +1,38 @@
+# ==============================================================================
+# Edubrotech Server (NestJS + TypeScript + Vitest) .gitignore
+# ==============================================================================
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# NestJS compiled output
+dist/
+build/
+
+# TypeScript build cache
+*.tsbuildinfo
+tsconfig.build.tsbuildinfo
+
+# Environment Variables & Secrets
+.env
+.env.*
+.env*.local
+!.env.example
+
+# Testing & Code Coverage
+coverage/
+test-results/
+
+# Logs & Debugging
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# System & Editor
+.DS_Store
+*.pem
